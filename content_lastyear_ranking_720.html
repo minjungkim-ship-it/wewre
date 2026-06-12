@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8"/>
+  <title>25년 6월 인기 키워드 순위</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, 'Pretendard', 'Apple SD Gothic Neo', sans-serif;
+    }
+
+    .card {
+      width: 720px;
+      background: #ffffff;
+      border-radius: 20px;
+      overflow: hidden;
+      padding: 28px 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      border: 1px solid rgba(0,0,0,0.08);
+    }
+
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .title-wrap { display: flex; align-items: center; gap: 10px; }
+    .dot {
+      width: 7px; height: 7px; border-radius: 50%;
+      background: #FF4F7B;
+      animation: blink 1.4s ease-in-out infinite;
+    }
+    @keyframes blink { 0%,100%{opacity:1} 50%{opacity:0.3} }
+    .title {
+      font-size: 20px; font-weight: 700;
+      color: rgba(0,0,0,0.85);
+      letter-spacing: -0.5px;
+    }
+    .period-badge {
+      display: inline-flex; align-items: center;
+      background: rgba(255,79,123,0.08);
+      border: 1px solid rgba(255,79,123,0.22);
+      border-radius: 20px;
+      padding: 4px 14px;
+      font-size: 13px; font-weight: 700;
+      color: #FF4F7B;
+    }
+
+    .divider {
+      width: 100%; height: 1px;
+      background: rgba(0,0,0,0.08);
+    }
+
+    .legend {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px; font-weight: 500;
+      color: rgba(0,0,0,0.40);
+    }
+    .legend-box {
+      width: 14px; height: 14px;
+      border-radius: 3px;
+      background: rgba(255,79,123,0.18);
+      flex-shrink: 0;
+    }
+
+    .sections {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 0;
+    }
+
+    .section { display: flex; flex-direction: column; }
+    .section:not(:last-child) {
+      border-right: 1px solid rgba(0,0,0,0.08);
+      padding-right: 14px;
+      margin-right: 14px;
+    }
+
+    .col-header {
+      display: grid;
+      grid-template-columns: 36px 1fr;
+      align-items: center;
+      padding: 0 4px 8px 4px;
+      border-bottom: 1px solid rgba(0,0,0,0.08);
+      margin-bottom: 2px;
+    }
+    .col-label {
+      font-size: 13px; font-weight: 600;
+      color: rgba(0,0,0,0.75);
+      text-align: center;
+    }
+    .col-label.kw { text-align: left; }
+
+    .rank-row {
+      display: grid;
+      grid-template-columns: 36px 1fr;
+      align-items: center;
+      padding: 5.5px 4px;
+      border-radius: 6px;
+      transition: background 0.15s ease;
+      cursor: default;
+    }
+    .rank-row:hover { background: rgba(0,0,0,0.03); }
+
+    .rank-num {
+      font-size: 14px; font-weight: 800;
+      color: rgba(0,0,0,0.55);
+      text-align: center;
+      width: 28px;
+      border-radius: 4px;
+      padding: 1px 0;
+    }
+    .rank-num.rank-1,
+    .rank-num.rank-2,
+    .rank-num.rank-3 { color: #FF4F7B; }
+
+    .rank-num.match {
+      background: rgba(255,79,123,0.18);
+      color: #FF4F7B;
+    }
+    .rank-num.rank-1.match,
+    .rank-num.rank-2.match,
+    .rank-num.rank-3.match {
+      background: rgba(255,79,123,0.18);
+      color: #FF4F7B;
+    }
+
+    .rank-kw {
+      font-size: 15px; font-weight: 600;
+      color: rgba(0,0,0,0.82);
+      letter-spacing: -0.2px;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+
+    <div class="header">
+      <div class="title-wrap">
+        <span class="dot"></span>
+        <span class="title">25년 6월 인기 키워드 순위</span>
+      </div>
+      <span class="period-badge">2025년 6월</span>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="legend">
+      <span class="legend-box"></span>
+      <span>2026년 6월 2주차와 겹치는 키워드</span>
+    </div>
+
+    <div class="sections">
+      <!-- 1~17 -->
+      <div class="section">
+        <div class="col-header">
+          <span class="col-label">순위</span>
+          <span class="col-label kw">키워드</span>
+        </div>
+        <div class="rank-row"><span class="rank-num rank-1 match">01</span><span class="rank-kw">반팔</span></div>
+        <div class="rank-row"><span class="rank-num rank-2 match">02</span><span class="rank-kw">반바지</span></div>
+        <div class="rank-row"><span class="rank-num rank-3 match">03</span><span class="rank-kw">나시</span></div>
+        <div class="rank-row"><span class="rank-num match">04</span><span class="rank-kw">반팔티</span></div>
+        <div class="rank-row"><span class="rank-num match">05</span><span class="rank-kw">가방</span></div>
+        <div class="rank-row"><span class="rank-num match">06</span><span class="rank-kw">원피스</span></div>
+        <div class="rank-row"><span class="rank-num match">07</span><span class="rank-kw">버뮤다</span></div>
+        <div class="rank-row"><span class="rank-num match">08</span><span class="rank-kw">셔츠</span></div>
+        <div class="rank-row"><span class="rank-num match">09</span><span class="rank-kw">버뮤다 팬츠</span></div>
+        <div class="rank-row"><span class="rank-num match">10</span><span class="rank-kw">바지</span></div>
+        <div class="rank-row"><span class="rank-num match">11</span><span class="rank-kw">수영복</span></div>
+        <div class="rank-row"><span class="rank-num match">12</span><span class="rank-kw">가디건</span></div>
+        <div class="rank-row"><span class="rank-num match">13</span><span class="rank-kw">여름바지</span></div>
+        <div class="rank-row"><span class="rank-num match">14</span><span class="rank-kw">블라우스</span></div>
+        <div class="rank-row"><span class="rank-num match">15</span><span class="rank-kw">여름 가디건</span></div>
+        <div class="rank-row"><span class="rank-num match">16</span><span class="rank-kw">목걸이</span></div>
+        <div class="rank-row"><span class="rank-num match">17</span><span class="rank-kw">청바지</span></div>
+      </div>
+
+      <!-- 18~34 -->
+      <div class="section">
+        <div class="col-header">
+          <span class="col-label">순위</span>
+          <span class="col-label kw">키워드</span>
+        </div>
+        <div class="rank-row"><span class="rank-num match">18</span><span class="rank-kw">치마</span></div>
+        <div class="rank-row"><span class="rank-num match">19</span><span class="rank-kw">오프숄더</span></div>
+        <div class="rank-row"><span class="rank-num match">20</span><span class="rank-kw">반지</span></div>
+        <div class="rank-row"><span class="rank-num match">21</span><span class="rank-kw">폰케이스</span></div>
+        <div class="rank-row"><span class="rank-num match">22</span><span class="rank-kw">아이폰 케이스</span></div>
+        <div class="rank-row"><span class="rank-num match">23</span><span class="rank-kw">여름</span></div>
+        <div class="rank-row"><span class="rank-num match">24</span><span class="rank-kw">잠옷</span></div>
+        <div class="rank-row"><span class="rank-num match">25</span><span class="rank-kw">후드집업</span></div>
+        <div class="rank-row"><span class="rank-num match">26</span><span class="rank-kw">비키니</span></div>
+        <div class="rank-row"><span class="rank-num match">27</span><span class="rank-kw">키링</span></div>
+        <div class="rank-row"><span class="rank-num match">28</span><span class="rank-kw">반팔셔츠</span></div>
+        <div class="rank-row"><span class="rank-num match">29</span><span class="rank-kw">청반바지</span></div>
+        <div class="rank-row"><span class="rank-num match">30</span><span class="rank-kw">팔찌</span></div>
+        <div class="rank-row"><span class="rank-num match">31</span><span class="rank-kw">필통</span></div>
+        <div class="rank-row"><span class="rank-num match">32</span><span class="rank-kw">모자</span></div>
+        <div class="rank-row"><span class="rank-num match">33</span><span class="rank-kw">여름옷</span></div>
+        <div class="rank-row"><span class="rank-num match">34</span><span class="rank-kw">티셔츠</span></div>
+      </div>
+
+      <!-- 35~50 -->
+      <div class="section">
+        <div class="col-header">
+          <span class="col-label">순위</span>
+          <span class="col-label kw">키워드</span>
+        </div>
+        <div class="rank-row"><span class="rank-num match">35</span><span class="rank-kw">파우치</span></div>
+        <div class="rank-row"><span class="rank-num">36</span><span class="rank-kw">여름셔츠</span></div>
+        <div class="rank-row"><span class="rank-num match">37</span><span class="rank-kw">샌들</span></div>
+        <div class="rank-row"><span class="rank-num match">38</span><span class="rank-kw">케이스</span></div>
+        <div class="rank-row"><span class="rank-num match">39</span><span class="rank-kw">기본티</span></div>
+        <div class="rank-row"><span class="rank-num">40</span><span class="rank-kw">에어팟케이스</span></div>
+        <div class="rank-row"><span class="rank-num match">41</span><span class="rank-kw">지갑</span></div>
+        <div class="rank-row"><span class="rank-num">42</span><span class="rank-kw">양말</span></div>
+        <div class="rank-row"><span class="rank-num">43</span><span class="rank-kw">레인부츠</span></div>
+        <div class="rank-row"><span class="rank-num">44</span><span class="rank-kw">지비츠</span></div>
+        <div class="rank-row"><span class="rank-num match">45</span><span class="rank-kw">하객룩</span></div>
+        <div class="rank-row"><span class="rank-num">46</span><span class="rank-kw">틴트</span></div>
+        <div class="rank-row"><span class="rank-num">47</span><span class="rank-kw">벨트</span></div>
+        <div class="rank-row"><span class="rank-num match">48</span><span class="rank-kw">여름원피스</span></div>
+        <div class="rank-row"><span class="rank-num">49</span><span class="rank-kw">청치마</span></div>
+        <div class="rank-row"><span class="rank-num match">50</span><span class="rank-kw">캡나시</span></div>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>
